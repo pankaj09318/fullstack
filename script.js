@@ -54,14 +54,15 @@ form.addEventListener("submit", function (e) {
 
     // Email format check
     if (!emailInput.value.includes("@") || !emailInput.value.includes(".")) {
-        messageBox.textContent = "⚠ Please enter a valid email.";
+        messageBox.textContent = "Please enter a valid email.";
         emailInput.style.borderColor = "red";
         return;
     }
 
     // SUCCESS
     messageBox.style.color = "green";
-    messageBox.textContent = "✔ Message submitted successfully!";
+    messageBox.textContent = "Message submitted successfully!";
 
     form.reset();
 });
+
