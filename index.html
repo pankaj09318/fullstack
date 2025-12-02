@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pankaj Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Hero Section with Background Video -->
+    <section id="video">
+        <video autoplay muted loop id="bg-video">
+            <source src="mov_bbb.mp4" type="video/mp4">
+        </video>
+
+        <header>
+            <h3>Pankaj</h3>
+            <nav class="navbar">
+                <!-- Mobile Menu Button (placed first for better mobile layout) -->
+                <button class="menu-toggle" id="menu-button" aria-expanded="false" aria-label="Toggle navigation">
+                    ☰
+                </button>
+
+                <ul class="nav-links">
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+    </section>
+
+    <!-- About Section -->
+    <section id="About">
+        <h1>About Me</h1>
+        <p>
+            Hi, my name is Pankaj Ghimire. I study at Herald College Kathmandu.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="Projects">
+        <h1>My Projects</h1>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="project1.jpg" alt="Preview of Project One">
+                <h2>Project One</h2>
+                <p>
+                    This is a short description of your first project. Explain what the project does
+                    and what technologies you used.
+                </p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <img src="project2.jpg" alt="Preview of Project Two">
+                <h2>Project Two</h2>
+                <p>
+                    This is a short description of your second project. Describe the purpose
+                    and features of your project.
+                </p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="Contact">
+        <h1>Contact Me</h1>
+
+        <form>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Your Name">
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Your Email">
+
+            <label for="message">Message:</label>
+            <textarea id="message" placeholder="Enter your message here"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 Pankaj. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
